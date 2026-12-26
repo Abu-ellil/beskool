@@ -45,6 +45,10 @@ jobs:
         uses: actions/upload-artifact@v7.0.2
         with:
           name: beskool-${{ matrix.os }}
-          path: release/*
+          # Only the installer itself — not the unpacked build dir
+          path: |
+            release/*.AppImage
+            release/*.exe
+            release/*.dmg
           if-no-files-found: error
           retention-days: 14
