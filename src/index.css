@@ -1,0 +1,63 @@
+@import "tailwindcss";
+
+:root {
+  --primary: #00354D;
+  --primary-container: #0F4C6B;
+  --primary-soft: #E5F2FF;
+  --secondary: #006C46;
+  --secondary-soft: #D8FBE6;
+  --secondary-ink: #003822;
+  --danger: #BA1A1A;
+  --danger-soft: #FFDAD6;
+  --warning: #B45309;
+  --warning-soft: #FEF3C7;
+  --bg: #F8F9FF;
+  --surface: #FFFFFF;
+  --surface-low: #EFF4FF;
+  --surface-border: #C1C7CE;
+  --ink: #0D1C2E;
+  --ink-muted: #41484D;
+}
+
+html,
+body {
+  background-color: var(--bg);
+  color: var(--ink);
+  font-family: "IBM Plex Sans Arabic", "Cairo", "Noto Sans Arabic", "Segoe UI",
+    Tahoma, Arial, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Numeric values: keep digits LTR and aligned in tables/receipts */
+.num {
+  font-variant-numeric: tabular-nums;
+  direction: ltr;
+  unicode-bidi: isolate;
+}
+
+/* ---------- Print: A4 portrait, single sheet receipt ---------- */
+@page {
+  size: A4 portrait;
+  margin: 6mm;
+}
+
+@media print {
+  html,
+  body {
+    background: #fff;
+  }
+
+  .no-print {
+    display: none !important;
+  }
+
+  .print-sheet {
+    width: 100%;
+    max-width: 100%;
+    box-shadow: none !important;
+    border: none !important;
+    margin: 0 !important;
+    page-break-inside: avoid;
+    break-inside: avoid;
+  }
+}
