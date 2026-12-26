@@ -1,7 +1,7 @@
 {
   "name": "mizan-beskool",
   "productName": "ميزان بيسكول",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "weighbridge management app (ميزان بيسكول)",
   "main": "dist-electron/electron/main.js",
   "private": true,
